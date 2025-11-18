@@ -31,10 +31,5 @@ yarn-error.log*
 # turbo
 .turbo
 
-
-pnpm-lock.yaml
 apps/web/.env
 apps/web/database/vontigo.db
-
-apps/web/.env
-apps/web/.env
